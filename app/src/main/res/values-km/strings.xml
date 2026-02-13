@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hello_text">សាយ័នសួស្តី​</string>
+    <string name="plan_seihavin">ផ្លង់ សីហាវីន</string>
+    <string name="task">ការងាររបស់អ្នកជិតរួចរាល់ហើយ</string>
+    <string name="view_task">ចូលមើលការងារ</string>
+    <string name="progress">ដំណើរការងារ</string>
+    <string name="office_project">ការងាររបស់ការិយាល័យ</string>
+    <string name="personal_project">ការងារផ្ទាល់ខ្លូន</string>
+    <string name="Grocery_shopping_app_design">ការងារឌីហ្សាញរបស់ហាងលក់ទំនិញ</string>
+    <string name="Urban_Eats_redesign_challenge">ការងារឌីហ្សាញរបស់ក្រុមហ៊ុនអាហារ</string>
+    <string name="Task_Groups">ការងារជាក្រុម</string>
+    <string name="Office_Project">ការងាររបស់ការិយាល័យ</string>
+    <string name="Twentythree_Tasks">មាន២៣ការងារ</string>
+    <string name="thirty_Tasks">មាន៣០ការងារ</string>
+    <string name="Daily_Study">ការងារប្រចាំថ្ងៃ</string>
+    <string name="three_Tasks">មាន៣ការងារ</string>
+
+
+
+
+</resources>

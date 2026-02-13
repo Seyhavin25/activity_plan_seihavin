@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">activity_practice1</string>
+    <string name="hello_text">Hello World</string>
+    <string name="plan_seihavin"> Plan Seihavin</string>
+    <string name="task">Your today\'s task almost done!</string>
+    <string name="view_task">View your task</string>
+    <string name="progress">Progress</string>
+    <string name="office_project">Office project</string>
+    <string name="personal_project">Personal project</string>
+    <string name="Grocery_shopping_app_design">Grocery shopping app design</string>
+    <string name="Urban_Eats_redesign_challenge">Urban Eats redesign challenge</string>
+    <string name="Task_Groups">Task Groups</string>
+    <string name="Office_Project">Office Project</string>
+    <string name="Twentythree_Tasks">23 Tasks</string>
+
+
+
+     <string name="thirty_Tasks">30 Tasks</string>
+
+     <string name="three_Tasks">3 Tasks</string>
+
+     <string name="Daily_Study">Daily Study</string>
+</resources>
