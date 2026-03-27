@@ -1,26 +1,29 @@
 package com.example.activity_practice1;
-
 import android.content.Intent;
 import android.os.Bundle;
-import androidx.annotation.Nullable;
+import android.widget.Button;
 import androidx.appcompat.app.AppCompatActivity;
 import com.example.activity_practice1.databinding.Practice1Binding;
+import com.example.activity_practice1.databinding.TestBinding;
 
 public class LoginActivity extends AppCompatActivity {
-    Practice1Binding binding;
+    TestBinding binding;
+
+
 
     @Override
-    protected void onCreate(@Nullable Bundle savedInstanceState) {
+    protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        binding = Practice1Binding.inflate(getLayoutInflater());
+        binding = TestBinding.inflate(getLayoutInflater());
         setContentView(binding.getRoot());
-        binding.started.setOnClickListener(v -> {
-            Intent intent = new Intent(this, MainActivity.class);
 
-
+        // ADD TASK button → go to AddTaskActivity
+        binding.addTask.setOnClickListener(v -> {
+            Intent intent = new Intent(this, AddTaskActivity.class);
             startActivity(intent);
         });
     }
+
 
     @Override
     protected void onStart() {
